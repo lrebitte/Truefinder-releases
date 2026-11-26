@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Truefinder</title>
+        <item>
+            <title>1.0.1</title>
+            <pubDate>Thu, 26 Nov 2026 17:10:55 -0300</pubDate>
+            <sparkle:version>202611261625</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Truefinder 1.0.1</h2>
+<ul>
+<li>Uso do disco: seleção com clique, Delete para a Lixeira, barra de ações e resultado guardado entre aberturas</li>
+<li>Detalhes do disco: marca, modelo, saúde (SMART), partições, volumes APFS e swap</li>
+<li>Mesa de trabalho: seções próprias, renomear seções e organizar arrastando</li>
+<li>Arrastar arquivos do Truefinder para outros apps e para a Mesa de trabalho</li>
+<li>Privacidade: ocultar e limpar os Recentes</li>
+<li>Permissões mais claras, com o assistente na abertura enquanto faltar acesso</li>
+<li>Ícone sem moldura no macOS 26 e foto do desenvolvedor no Sobre</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/lrebitte/Truefinder-releases/main/updates/Truefinder-1.0.1.zip" length="3145231" type="application/octet-stream" sparkle:edSignature="p6qZtTFzuGUYvuUdUoHF92t5xexY+sUjJyEli43aBw1fvl1uTUTEMf3vvp6CFWdOUnB+baYAT00Y1v9YPBHUAQ=="/>
+        </item>
+    </channel>
+</rss>
