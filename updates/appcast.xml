@@ -3,6 +3,22 @@
     <channel>
         <title>Truefinder</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Thu, 26 Nov 2026 17:35:17 -0300</pubDate>
+            <sparkle:version>202611261733</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Truefinder 1.0.2</h2>
+<ul>
+<li>Agora em 13 idiomas, com detecção automática e escolha em Configurações. Now in 13 languages, detected automatically, with a language picker in Settings.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/lrebitte/Truefinder-releases/main/updates/Truefinder-1.0.2.zip" length="3433919" type="application/octet-stream" sparkle:edSignature="/6bVa3IWt0QAU5axPVBZWDC9CUNHtc6I419DuvPC4dqSk7ohabPMMeOA8UjD0ih5TGtlXlshtJGO55pAUdYlAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/lrebitte/Truefinder-releases/main/updates/Truefinder202611261733-202611261625.delta" sparkle:deltaFrom="202611261625" length="725074" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="C0/fLWx9KME0vhNqsVfP4p+4SWNYpeO4DxGDhK5nu9E3THRxbR49/ZLINjayReCfI8GFBDt5JmNsC5vYVKFbBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Thu, 26 Nov 2026 17:10:55 -0300</pubDate>
             <sparkle:version>202611261625</sparkle:version>
