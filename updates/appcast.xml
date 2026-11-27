@@ -3,6 +3,23 @@
     <channel>
         <title>Truefinder</title>
         <item>
+            <title>1.0.3</title>
+            <pubDate>Fri, 27 Nov 2026 12:10:08 -0300</pubDate>
+            <sparkle:version>202611271207</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Truefinder 1.0.3</h2>
+<ul>
+<li>Ordenando por data, os arquivos aparecem antes das pastas</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/lrebitte/Truefinder-releases/main/updates/Truefinder-1.0.3.zip" length="3434599" type="application/octet-stream" sparkle:edSignature="FXY/SoNMNOaGhBAluFlfHLKuJkaJY1WvNBVHTHZAxYdg5mHr5ZHQaKq7VSa+9i3muDuiIjxnCkky50yTnb8UDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/lrebitte/Truefinder-releases/main/updates/Truefinder202611271207-202611261733.delta" sparkle:deltaFrom="202611261733" length="160390" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="O83NwHq+UmprBAh2Hw9qYdAcZHuT/GLaX1xiuaYlVwrhHWuhemiN8I58asWZByJxheMV6tEabsiMpKZ680dLCQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/lrebitte/Truefinder-releases/main/updates/Truefinder202611271207-202611261625.delta" sparkle:deltaFrom="202611261625" length="727494" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dMNu+B38xC4uAhamuS09nGXPebMH5flzwQ6srEU1KW3/Ws7myH1oxm/ix+ljEr599cQ0xDM3IpnJ8Nj5AVSqAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.2</title>
             <pubDate>Thu, 26 Nov 2026 17:35:17 -0300</pubDate>
             <sparkle:version>202611261733</sparkle:version>
